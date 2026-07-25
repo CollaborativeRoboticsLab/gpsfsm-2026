@@ -490,6 +490,31 @@ body {
   margin: 0;
 }
 
+.image-lightbox-trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  cursor: zoom-in;
+}
+
+.image-lightbox-trigger img {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.image-lightbox-trigger:hover img,
+.image-lightbox-trigger:focus-visible img {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.image-lightbox-trigger:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 6px;
+  border-radius: var(--border-radius);
+}
+
 .experiment-media-grid .experiment-media-panel:nth-child(3) {
   grid-column: 1 / -1;
   max-width: 85%;
@@ -521,6 +546,81 @@ body {
 
 .experiment-media-grid .experiment-media-panel:nth-child(3) img {
   box-shadow: var(--shadow-lg);
+}
+
+.conclusion-highlight {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border-left: 4px solid var(--accent-color);
+  border-radius: var(--border-radius);
+  background: var(--background-accent);
+  box-shadow: var(--shadow-md);
+  font-weight: 500;
+}
+
+.image-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.image-lightbox[hidden] {
+  display: none;
+}
+
+.image-lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(9, 12, 18, 0.85);
+  backdrop-filter: blur(6px);
+}
+
+.image-lightbox-dialog {
+  position: relative;
+  z-index: 1;
+  max-width: min(1100px, 100%);
+  max-height: calc(100vh - 3rem);
+}
+
+.image-lightbox-dialog img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100vh - 3rem);
+  border-radius: var(--border-radius);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.45);
+  background: var(--background-secondary);
+}
+
+.image-lightbox-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(9, 12, 18, 0.72);
+  color: #fff;
+  cursor: pointer;
+}
+
+.image-lightbox-close:hover,
+.image-lightbox-close:focus-visible {
+  background: rgba(9, 12, 18, 0.92);
+}
+
+.image-lightbox-close:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
 }
 
 /* Pagination and Misc Improvements */

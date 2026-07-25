@@ -196,6 +196,53 @@ function setupVideoCarouselAutoplay() {
     });
 }
 
+function setupImageLightbox() {
+    const lightbox = document.getElementById('imageLightbox');
+    const preview = document.getElementById('imageLightboxPreview');
+    const triggers = document.querySelectorAll('.image-lightbox-trigger');
+
+    if (!lightbox || !preview || triggers.length === 0) return;
+
+    function closeLightbox() {
+        lightbox.hidden = true;
+        lightbox.setAttribute('aria-hidden', 'true');
+        preview.setAttribute('src', '');
+        preview.setAttribute('alt', '');
+        document.body.classList.remove('lightbox-open');
+    }
+
+    function openLightbox(trigger) {
+        const imageSrc = trigger.getAttribute('data-lightbox-image');
+        const imageAlt = trigger.getAttribute('data-lightbox-alt') || '';
+
+        if (!imageSrc) return;
+
+        preview.setAttribute('src', imageSrc);
+        preview.setAttribute('alt', imageAlt);
+        lightbox.hidden = false;
+        lightbox.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('lightbox-open');
+    }
+
+    triggers.forEach(trigger => {
+        trigger.addEventListener('click', function () {
+            openLightbox(trigger);
+        });
+    });
+
+    lightbox.addEventListener('click', function (event) {
+        if (event.target instanceof HTMLElement && event.target.closest('[data-lightbox-close="true"]')) {
+            closeLightbox();
+        }
+    });
+
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && !lightbox.hidden) {
+            closeLightbox();
+        }
+    });
+}
+
 $(document).ready(function () {
     applyTheme(getStoredTheme());
 
@@ -217,5 +264,8 @@ $(document).ready(function () {
 
     // Setup video autoplay for carousel
     setupVideoCarouselAutoplay();
+
+    // Enable click-to-enlarge previews for selected experiment images
+    setupImageLightbox();
 
 })

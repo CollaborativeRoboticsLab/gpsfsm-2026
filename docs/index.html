@@ -294,7 +294,7 @@
                 <div class="column has-text-centered">
                   <div class="publication-links">
                     <span class="link-block">
-                      <a href="static/pdfs/sample.pdf" target="_blank"
+                      <a href="https://doi.org/10.48550/arXiv.2607.15674" target="_blank"
                         class="external-link button is-normal is-rounded is-dark">
                         <span class="icon">
                           <i class="fas fa-file-pdf"></i>
@@ -319,6 +319,15 @@
                           <i class="fas fa-quote-right"></i>
                         </span>
                         <span>Citation</span>
+                      </a>
+                    </span>
+
+                    <span class="link-block">
+                      <a href="#system-setup" class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                          <i class="fab fa-github"></i>
+                        </span>
+                        <span>Codebase Repositories</span>
                       </a>
                     </span>
                   </div>
@@ -459,7 +468,7 @@
     <!-- End image carousel -->
 
     <!-- System setup -->
-    <section class="section hero is-light">
+    <section class="section hero is-light" id="system-setup">
       <div class="container is-max-desktop">
         <div class="columns is-centered has-text-centered">
           <div class="content has-text-justified">
@@ -739,13 +748,13 @@
           <div id="results-carousel" class="carousel results-carousel experiment-pair-carousel">
             <div class="item item-video1">
               <p class="experiment-media-description">Task 1 shows a simple waypoint navigation rollout, paired
-                executing fabric with the
-                aggregate success, failure, and latency summary across evaluated models and prompting modes.</p>
+                executing fabric with the aggregate success, failure, and latency summary across evaluated models and
+                prompting modes.</p>
               <div class="experiment-media-grid">
                 <figure class="experiment-media-panel">
                   <figcaption class="experiment-media-label">Execution video</figcaption>
                   <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-                    <source src="static/videos/Task_1_x2.5.mp4" type="video/mp4">
+                    <source src="static/videos/experiment_1_task_1_x2.5.mp4" type="video/mp4">
                   </video>
                 </figure>
                 <figure class="experiment-media-panel">
@@ -768,7 +777,7 @@
                 <figure class="experiment-media-panel">
                   <figcaption class="experiment-media-label">Execution video</figcaption>
                   <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-                    <source src="static/videos/Task_2_x7.mp4" type="video/mp4">
+                    <source src="static/videos/experiment_1_task_2_x7.mp4" type="video/mp4">
                   </video>
                 </figure>
                 <figure class="experiment-media-panel">
@@ -791,7 +800,7 @@
                 <figure class="experiment-media-panel">
                   <figcaption class="experiment-media-label">Execution video</figcaption>
                   <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-                    <source src="static/videos/Task_3_x8.mp4" type="video/mp4">
+                    <source src="static/videos/experiment_1_task_3_x8.mp4" type="video/mp4">
                   </video>
                 </figure>
                 <figure class="experiment-media-panel">
@@ -815,7 +824,7 @@
                 <figure class="experiment-media-panel">
                   <figcaption class="experiment-media-label">Execution video</figcaption>
                   <video poster="" id="video4" controls muted loop height="100%" preload="metadata">
-                    <source src="static/videos/Task_4_x10.mp4" type="video/mp4">
+                    <source src="static/videos/experiment_1_task_4_x10.mp4" type="video/mp4">
                   </video>
                 </figure>
                 <figure class="experiment-media-panel">
@@ -839,7 +848,7 @@
                 <figure class="experiment-media-panel">
                   <figcaption class="experiment-media-label">Execution video</figcaption>
                   <video poster="" id="video5" controls muted loop height="100%" preload="metadata">
-                    <source src="static/videos/Task_5_x10.mp4" type="video/mp4">
+                    <source src="static/videos/experiment_1_task_5_x10.mp4" type="video/mp4">
                   </video>
                 </figure>
                 <figure class="experiment-media-panel">
@@ -866,27 +875,111 @@
       <div class="hero-body">
         <div class="container">
           <h2 class="title is-3">Experiment 2</h2>
-          <div id="results-carousel" class="carousel results-carousel">
+          <div id="results-carousel" class="carousel results-carousel experiment-pair-carousel">
             <div class="item item-video1">
-              <!-- TODO: Add poster image for better preview -->
-              <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-                <!-- Your video file here -->
-                <source src="static/videos/carousel1.mp4" type="video/mp4">
-              </video>
+              <p class="experiment-media-description">Task 1 (<a
+                  href="https://github.com/CollaborativeRoboticsLab/turtlebot_capabilities/blob/main/plans/turtlebot_5.xml"
+                  target="_blank">Turtlebot execution plan 5</a>) shows a plan generation for moving the robot some
+                distance and asking it to describe the environment. Click on the plan to enlarge it.
+                <a href="https://github.com/CollaborativeRoboticsLab/gpsfsm-2026/tree/main/Experiment_2/iteration_2/plan_5"
+                  target="_blank">Check logs here</a>
+              </p>
+              <div class="experiment-media-grid">
+                <figure class="experiment-media-panel">
+                  <figcaption class="experiment-media-label">Execution video</figcaption>
+                  <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
+                    <source src="static/videos/experiment_2_task_5.mp4" type="video/mp4">
+                  </video>
+                </figure>
+                <figure class="experiment-media-panel">
+                  <figcaption class="experiment-media-label">Fabric Instances </figcaption>
+                  <button class="image-lightbox-trigger" type="button"
+                    data-lightbox-image="static/images/experiment-2/task_5.png"
+                    data-lightbox-alt="Experiment 2 task 1 behaviour plan for executing the navigation task"
+                    aria-label="Open enlarged view of the Experiment 2 task 1 behaviour plan">
+                    <img src="static/images/experiment-2/task_5.png"
+                      alt="Experiment 2 task 1 behaviour plan for executing the interaction task" loading="lazy">
+                  </button>
+                </figure>
+              </div>
             </div>
             <div class="item item-video2">
-              <!-- TODO: Add poster image for better preview -->
-              <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-                <!-- Your video file here -->
-                <source src="static/videos/carousel2.mp4" type="video/mp4">
-              </video>
+              <p class="experiment-media-description">Task 2 (<a
+                  href="https://github.com/CollaborativeRoboticsLab/turtlebot_capabilities/blob/main/plans/turtlebot_6.xml"
+                  target="_blank">Turtlebot execution plan 6</a>) shows a plan generation asking the a person nearby
+                their name and returning to the starting position and repeating it. Click on the plan to enlarge it.
+                It needs to be highlighted that this plan is more failure-prone than the previous one, as it requires
+                data transition between capabilities and current plan generation tend to mess up capability wiring
+                occasionally. The attached logs relate to such a failure. But our approach makes sure that rest of the
+                plan executes correctly. Click on the plan to enlarge it.
+                <a href="https://github.com/CollaborativeRoboticsLab/gpsfsm-2026/tree/main/Experiment_2/iteration_2/plan_6"
+                  target="_blank">Check logs here</a>
+              </p>
+              <div class="experiment-media-grid">
+                <figure class="experiment-media-panel">
+                  <figcaption class="experiment-media-label">Execution video</figcaption>
+                  <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
+                    <source src="static/videos/experiment_2_task_6.mp4" type="video/mp4">
+                  </video>
+                </figure>
+                <figure class="experiment-media-panel">
+                  <figcaption class="experiment-media-label">Fabric Instances </figcaption>
+                  <button class="image-lightbox-trigger" type="button"
+                    data-lightbox-image="static/images/experiment-2/task_6.png"
+                    data-lightbox-alt="Experiment 2 task 2 behaviour plan for executing the navigation task"
+                    aria-label="Open enlarged view of the Experiment 2 task 2 behaviour plan">
+                    <img src="static/images/experiment-2/task_6.png"
+                      alt="Experiment 2 task 2 behaviour plan for executing the interaction task" loading="lazy">
+                  </button>
+                </figure>
+              </div>
             </div>
             <div class="item item-video3">
-              <!-- TODO: Add poster image for better preview -->
-              <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-                <!-- Your video file here -->
-                <source src="static/videos/carousel3.mp4" type="video/mp4">
-              </video>
+              <p class="experiment-media-description">Task 3 (<a
+                  href="https://github.com/CollaborativeRoboticsLab/turtlebot_capabilities/blob/main/plans/turtlebot_7.xml"
+                  target="_blank">Turtlebot execution plan 7</a>) shows a plan generation asking the a person nearby
+                their name and returning to the starting position and repeating it. This experiment shows what happens
+                when the person is not there and thus forcing the system to handle the situation. Click on the plan to
+                enlarge it.
+                <a href="https://github.com/CollaborativeRoboticsLab/gpsfsm-2026/tree/main/Experiment_2/iteration_2/plan_7"
+                  target="_blank">Check logs here</a>
+              </p>
+              <div class="experiment-media-grid">
+                <figure class="experiment-media-panel">
+                  <figcaption class="experiment-media-label">Execution video</figcaption>
+                  <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
+                    <source src="static/videos/experiment_2_task_7.mp4" type="video/mp4">
+                  </video>
+                </figure>
+                <figure class="experiment-media-panel">
+                  <figcaption class="experiment-media-label">Fabric Instance</figcaption>
+                  <img src="static/images/experiment-2/task_7.png"
+                    alt="Experiment 2 task 7 behaviour plan for executing the navigation task" loading="lazy">
+                </figure>
+              </div>
+            </div>
+            <div class="item item-video4">
+              <p class="experiment-media-description">Task 4 (<a
+                  href="https://github.com/CollaborativeRoboticsLab/turtlebot_capabilities/blob/main/plans/turtlebot_7a.xml"
+                  target="_blank">Turtlebot execution plan 7a</a>) shows the same task as Task 3. But instead of using
+                audio, the system is asked to use vision. The video shows a silent failure caused by malformed XML plan
+                generation. Click on the plan to enlarge it.
+                <a href="https://github.com/CollaborativeRoboticsLab/gpsfsm-2026/tree/main/Experiment_2/iteration_2/plan_7a"
+                  target="_blank">Check logs here</a>
+              </p>
+              <div class="experiment-media-grid">
+                <figure class="experiment-media-panel">
+                  <figcaption class="experiment-media-label">Execution video</figcaption>
+                  <video poster="" id="video4" controls muted loop height="100%" preload="metadata">
+                    <source src="static/videos/experiment_2_task_7a.mp4" type="video/mp4">
+                  </video>
+                </figure>
+                <figure class="experiment-media-panel">
+                  <figcaption class="experiment-media-label">Fabric Instance</figcaption>
+                  <img src="static/images/experiment-2/task_7a.png"
+                    alt="Experiment 2 task 7a behaviour plan for executing the navigation task" loading="lazy">
+                </figure>
+              </div>
             </div>
           </div>
         </div>
@@ -894,50 +987,44 @@
     </section>
     <!-- End video carousel -->
 
-    <!-- Youtube video -->
-    <!-- <section class="hero is-small is-light">
-      <div class="hero-body">
-        <div class="container">
-          Paper video. 
-          <h2 class="title is-3">Video Presentation</h2>
-          <div class="columns is-centered has-text-centered">
-            <div class="column is-four-fifths">
-              <div class="publication-video">
-                TODO: Replace with your YouTube video ID
-                <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0"
-                  allow="autoplay; encrypted-media" allowfullscreen></iframe>
-              </div>
-            </div>
+    <!-- Conclusion -->
+    <section class="section hero">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="content has-text-justified">
+            <p>
+              We present GPSFSM as a practical generative FSM framework for robotic behaviour planning, combining
+              Fabric,
+              Capabilities2, and PromptTools into a deployable ROS 2 stack with event-driven execution and standardised
+              semantic capability descriptions.
+            </p>
+            <p>
+              Across our experiments, GPSFSM achieved stronger zero-shot and one-shot performance with GPT models than
+              BTGenBot, supporting the claim that simpler state-based semantics can make LLM-driven plan generation more
+              reliable. The main remaining limitation is that smaller local models still struggle with the size and
+              complexity of capability context.
+            </p>
+            <p class="conclusion-highlight">
+              Future work will extend the system to robot-arm manipulation, benchmark runtime efficiency against
+              Behaviour Trees, and improve robustness through LLM-assisted plan repair and environmental-interrupt
+              handling.
+            </p>
           </div>
         </div>
       </div>
-    </section> -->
-    <!-- End youtube video -->
+    </section>
+    <!-- End experimental setup -->
 
-
-
-    <!-- Paper poster -->
-    <!-- <section class="hero is-small is-light">
-      <div class="hero-body">
-        <div class="container">
-          <h2 class="title">Generated Plan Views</h2>
-
-          <div class="columns is-centered">
-            <div class="column is-half">
-              <img src="static/images/paper/plan-and-fabric-c.png" alt="Runner execution view for a Fabric plan">
-            </div>
-            <div class="column is-half">
-              <img src="static/images/paper/plan.png" alt="Detailed generated XML execution plan">
-            </div>
-          </div>
-          <p class="subtitle has-text-centered">
-            Example plan views showing the mapping from generated XML to runner-level execution structure.
-          </p>
-
-        </div>
-    </section> -->
-    <!--End paper poster -->
-
+    <div class="image-lightbox" id="imageLightbox" hidden aria-hidden="true">
+      <div class="image-lightbox-backdrop" data-lightbox-close="true"></div>
+      <div class="image-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Expanded image preview">
+        <button class="image-lightbox-close" type="button" data-lightbox-close="true"
+          aria-label="Close enlarged image view">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <img id="imageLightboxPreview" src="" alt="">
+      </div>
+    </div>
 
     <!--BibTex citation -->
     <section class="section" id="BibTeX">
@@ -951,12 +1038,14 @@
         </div>
         <pre id="bibtex-code">
           <code>
-@inproceedings{ratnayake2026gpsfsm,
-  title={A Generative Partially Specified Finite State Machine Approach to Complex Behaviour Planning},
-  author={Ratnayake, Kalana and Pritchard, Michael and Hinwood, David and Jayasuriya, Maleen and Herath, Damith},
-  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+@misc{ratnayake2026generativepartiallyspecifiedfinite,
+  title={A Generative Partially Specified Finite State Machine Approach to Complex Behaviour Planning}, 
+  author={Kalana Ratnayake and Michael Pritchard and David Hinwood and Maleen Jayasuriya and Damith Herath},
   year={2026},
-  url={https://github.com/CollaborativeRoboticsLab/gpsfsm-2026}
+  eprint={2607.15674},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2607.15674}, 
 }
           </code>
         </pre>
@@ -979,7 +1068,8 @@
               <h3 class="footer-panel-title">Funding</h3>
               <p>
                 This research was supported by an Australian Government Research Training Program (RTP) Scholarship,
-                DOI: https://doi.org/10.82133/C42F-K220.
+                DOI: <a href="https://doi.org/10.82133/C42F-K220"
+                  target="_blank">https://doi.org/10.82133/C42F-K220</a>.
               </p>
             </div>
             <div class="content footer-panel footer-credit-panel">
